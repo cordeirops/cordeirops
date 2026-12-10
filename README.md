@@ -9,14 +9,56 @@
 - **Government systems** at CELEPAR: traffic infractions, administrative appeals, debt collection and social assistance. I maintain production systems and help migrate legacy JBoss/WildFly and Struts/JSF applications to Quarkus 3, with Vue.js on the frontend.
 - **Open source**: IDE tooling, workflow orchestration and ML pipelines.
 
-## Open source contributions
+## Merged pull requests
 
-| Project | What I've worked on |
-| --- | --- |
-| [**LSP4IJ**](https://github.com/redhat-developer/lsp4ij/pulls?q=is%3Apr+author%3Acordeirops+is%3Amerged) (Red Hat) | LSP client for IntelliJ: notebook document synchronization for Jupyter, completion commit characters, `refactor.move` code actions, Markdown diagnostics |
-| [**Kubeflow Kale**](https://github.com/kubeflow/kale/pulls?q=is%3Apr+author%3Acordeirops+is%3Amerged) | Jupyter to Kubeflow Pipelines: Kubernetes Secrets in pipeline steps, a unified step configuration dialog, a local k3d dev cluster, UI fixes |
-| [**Kestra**](https://github.com/kestra-io/kestra/pulls?q=is%3Apr+author%3Acordeirops+is%3Amerged) | Focus ring fixes in the design system |
-| [**SmartCityApp**](https://github.com/Rajath2005/SmartCityApp/pulls?q=is%3Apr+author%3Acordeirops+is%3Amerged) | Docker setup, CI linting and contributor self-assign workflows |
+<!-- MERGED_PRS -->
+<details open>
+<summary><b>LSP4IJ</b> (9): LSP and DAP client for IntelliJ, by Red Hat</summary>
+
+- [test: run the notebook synchronization with the IDE's cells provider on IU 2025.3](https://github.com/redhat-developer/lsp4ij/pull/2577)
+- [feat: a language server whose notebookDocumentSync selects a Jupyter notebook gets it as a notebook document, no longer as a text document](https://github.com/redhat-developer/lsp4ij/pull/2458)
+- [feat: support completion commit characters](https://github.com/redhat-developer/lsp4ij/pull/2455)
+- [feat: support Markdown diagnostic messages](https://github.com/redhat-developer/lsp4ij/pull/2461)
+- [feat: support the refactor.move code action kind](https://github.com/redhat-developer/lsp4ij/pull/2457)
+- [feat: support preferred and disabled code actions](https://github.com/redhat-developer/lsp4ij/pull/2372)
+- [feat: show the Command tooltip of a code lens](https://github.com/redhat-developer/lsp4ij/pull/2374)
+- [feat: select the completion item that the language server preselects](https://github.com/redhat-developer/lsp4ij/pull/2289)
+- [fix: replace the whole word when a completion item is accepted with Tab](https://github.com/redhat-developer/lsp4ij/pull/2297)
+
+</details>
+
+<details>
+<summary><b>Kubeflow Kale</b> (8): Jupyter notebooks to Kubeflow Pipelines</summary>
+
+- [feat: add Kubernetes Secrets as environment variables to pipeline steps](https://github.com/kubeflow/kale/pull/891)
+- [feat: consolidate per-step config buttons into a single Configure dialog](https://github.com/kubeflow/kale/pull/908)
+- [feat(dev): add lightweight KFP local dev cluster via k3d](https://github.com/kubeflow/kale/pull/753)
+- [Validate pipeline name length in UI (max 124 characters)](https://github.com/kubeflow/kale/pull/763)
+- [fix: prevent deploy panel stacking on multiple clicks](https://github.com/kubeflow/kale/pull/602)
+- [feat(frontend): use notebook name as default pipeline name and handle TaskMissingError](https://github.com/kubeflow/kale/pull/524)
+- [JupyterLab Dark theme hides some kale features](https://github.com/kubeflow/kale/pull/517)
+- [Giving pipelines a default value so it will not fail](https://github.com/kubeflow/kale/pull/514)
+
+</details>
+
+<details>
+<summary><b>SmartCityApp</b> (5): city attractions app</summary>
+
+- [fix: replace manual .close() calls with try-with-resources in SmartCityApp](https://github.com/Rajath2005/SmartCityApp/pull/65)
+- [feat(ci): add Checkstyle linting on pull requests](https://github.com/Rajath2005/SmartCityApp/pull/68)
+- [feat(ci): add /assign and /take self-assign workflow](https://github.com/Rajath2005/SmartCityApp/pull/67)
+- [feat(docker): dockerize app and MySQL database](https://github.com/Rajath2005/SmartCityApp/pull/66)
+- [Create a 'Clear Screen' helper method](https://github.com/Rajath2005/SmartCityApp/pull/61)
+
+</details>
+
+<details>
+<summary><b>Kestra</b> (1): workflow orchestration platform</summary>
+
+- [fix(design-system): sidebar item, section title and favourite focus rings](https://github.com/kestra-io/kestra/pull/23166)
+
+</details>
+<!-- MERGED_PRS_END -->
 
 I also built a working MVP of a visual pipeline editor for Kale as part of a Google Summer of Code 2026 proposal.
 
