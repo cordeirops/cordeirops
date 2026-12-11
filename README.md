@@ -13,8 +13,9 @@
 
 <!-- MERGED_PRS -->
 <details open>
-<summary><b>LSP4IJ</b> (9): LSP and DAP client for IntelliJ, by Red Hat</summary>
+<summary><b>LSP4IJ</b> (10): LSP and DAP client for IntelliJ, by Red Hat</summary>
 
+- [docs: explain how to get diagnostics in Jupyter notebooks, step by step](https://github.com/redhat-developer/lsp4ij/pull/2579)
 - [test: run the notebook synchronization with the IDE's cells provider on IU 2025.3](https://github.com/redhat-developer/lsp4ij/pull/2577)
 - [feat: a language server whose notebookDocumentSync selects a Jupyter notebook gets it as a notebook document, no longer as a text document](https://github.com/redhat-developer/lsp4ij/pull/2458)
 - [feat: support completion commit characters](https://github.com/redhat-developer/lsp4ij/pull/2455)
